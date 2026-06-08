@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🛡️ Reels Blocker"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+            <Switch
+                android:id="@+id/masterSwitch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:thumbTint="#FF6432"
+                android:trackTint="#3A1A0A" />
+        </LinearLayout>
+
+        <!-- Status Card -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛡️ BLOCKING ACTIVE\nShort videos are being blocked"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_status_active"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- Service Status -->
+        <TextView
+            android:id="@+id/tvServiceStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠️ Accessibility Service: Checking..."
+            android:textColor="#FF9900"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Enable Service Button -->
+        <Button
+            android:id="@+id/btnEnableService"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="👉 Enable Service (Required)"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:backgroundTint="#FF6432"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Stats Card -->
+        <TextView
+            android:id="@+id/tvStats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Stats\n\n🚫 Videos Blocked: 0\n⏱️ Minutes Saved: 0\n📅 Hours Saved: 0h 0m"
+            android:textColor="#CCCCCC"
+            android:textSize="14sp"
+            android:padding="18dp"
+            android:layout_marginBottom="16dp"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/bg_card" />
+
+        <!-- Platforms Info -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚫 Blocking these apps:"
+            android:textColor="#FF6432"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• TikTok (entire app)\n• YouTube Shorts\n• Instagram Reels\n• Facebook Reels\n• Snapchat Spotlight\n• Pinterest Videos\n• Reddit Videos\n• LinkedIn Videos\n• Twitter/X Videos"
+            android:textColor="#AAAAAA"
+            android:textSize="13sp"
+            android:padding="16dp"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 Tip: After enabling the Accessibility Service, the blocker works automatically — even when the screen is on and you open a blocked app."
+            android:textColor="#666666"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>

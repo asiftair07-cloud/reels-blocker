@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Blocker</string>
+    <string name="accessibility_service_label">Reels &amp; Shorts Blocker</string>
+    <string name="accessibility_service_description">This service detects when you open short video apps like TikTok, Instagram Reels, or YouTube Shorts, and blocks them to help you reclaim your time.</string>
+</resources>

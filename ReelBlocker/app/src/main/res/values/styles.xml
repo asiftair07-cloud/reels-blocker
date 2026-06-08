@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange">#FF6432</color>
+    <color name="green">#00C853</color>
+    <color name="dark_bg">#0A0A14</color>
+    <color name="card_bg">#12121F</color>
+
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF6432</item>
+        <item name="colorPrimaryDark">#0A0A14</item>
+        <item name="colorAccent">#FF6432</item>
+        <item name="android:windowBackground">#0A0A14</item>
+        <item name="android:statusBarColor">#0A0A14</item>
+    </style>
+</resources>
